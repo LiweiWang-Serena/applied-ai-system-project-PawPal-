@@ -1,8 +1,7 @@
-
+![tests](https://github.com/studyinghardfoever/applied-ai-system-project-PawPal-/actions/workflows/test.yml/badge.svg)
 # PawPal+ : An AI Agent for Pet Care Scheduling
 
 ## Base Project
-
 This project extends **PawPal+**, originally built for AI110 Module 2
 (`ai110-module2show-pawpal-starter`). The original scenario: a busy pet
 owner needs help staying consistent with pet care, tracking tasks like
@@ -166,7 +165,7 @@ Agent: Yes, there is a scheduling conflict:
 
 ```bash
 # Original scheduling logic (no AI involved):
-pytest test_pawpal.py
+pytest --ignore=test_agent.py
 
 # Scripted AI agent conversations:
 python3 test_agent.py
@@ -176,11 +175,11 @@ Sample `pytest` output:
 
 ======== test session starts ========
 collected 5 items
-tests/test_pawpal.py::test_mark_complete PASSED
-tests/test_pawpal.py::test_add_task PASSED
-tests/test_pawpal.py::test_sort_by_time PASSED
-tests/test_pawpal.py::test_recurring_daily PASSED
-tests/test_pawpal.py::test_conflict PASSED
+test_pawpal.py::test_mark_complete PASSED
+test_pawpal.py::test_add_task PASSED
+test_pawpal.py::test_sort_by_time PASSED
+test_pawpal.py::test_recurring_daily PASSED
+test_pawpal.py::test_conflict PASSED
 ========= 5 passed in 0.07s ============
 
 
