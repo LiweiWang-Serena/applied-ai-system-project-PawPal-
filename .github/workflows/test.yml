@@ -46,4 +46,4 @@ jobs:
           # is configured. The tests in tests/ do not call the API.
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || 'ci-dummy-key' }}
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY || 'ci-dummy-key' }}
-        run: pytest -q tests/
+        run: pytest -q --ignore=test_agent.py
