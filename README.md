@@ -1,4 +1,4 @@
-![tests](https://github.com/studyinghardfoever/applied-ai-system-project-PawPal-/actions/workflows/test.yml/badge.svg)
+![tests](https://github.com/liweiwang-serena/applied-ai-system-project-PawPal-/actions/workflows/test.yml/badge.svg)
 # PawPal+ : An AI Agent for Pet Care Scheduling
 
 ## Base Project
